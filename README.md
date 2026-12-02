@@ -8,8 +8,8 @@ by the machine's owner or by NVTO, and nothing here reaches the owner's Mac.
 
 [中文说明](README.zh.md)
 
-**Status:** new. The recipes pass their checks but have not yet been run end to end on a lease; if one fails,
-please open an issue with its output and the machine's macOS version.
+**Status:** each recipe was run twice, from a fresh machine, on an NVTO lease with macOS 27.2.1 (December 2026). If
+one fails for you, please open an issue with its output and the machine's macOS version.
 
 ## Recipes
 
@@ -48,7 +48,7 @@ bash dev-tools.sh && bash node.sh 22 && bash tmux.sh && bash coding-agents.sh cl
 To use a fixed version of the recipes instead of the latest, put a tag or commit in place of `main`.
 
 Downloads go through the node's own line, which its owner limits, so they can be slower than in a data centre.
-`dev-tools.sh` is the large one; the others take seconds to a few minutes.
+`dev-tools.sh` is the large one: it took under 2 minutes on a fast line. The others take seconds.
 
 ## Keep in mind
 

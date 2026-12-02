@@ -16,6 +16,11 @@ eval "$(/opt/homebrew/bin/brew shellenv)"
 
 brew list uv >/dev/null 2>&1 || { say "Installing uv"; brew install uv; }
 
+# uv puts python3.12 and the like in ~/.local/bin; new terminals find them.
+line='export PATH="$HOME/.local/bin:$PATH"'
+grep -qxF "$line" ~/.zprofile 2>/dev/null || printf '\n%s\n' "$line" >> ~/.zprofile
+export PATH="$HOME/.local/bin:$PATH"
+
 if [ $# -gt 0 ]; then
   say "Installing Python $1"
   uv python install "$1"
@@ -26,4 +31,8 @@ fi
 
 say "Done. Installed Pythons:"
 uv python list --only-installed
-say "Use one with: uv run --python ${1:-3} python, or in a project: uv venv --python ${1:-3}"
+if [ $# -gt 0 ]; then
+  say "Open a new terminal to run python$1, or use uv run --python $1 python; in a project: uv venv --python $1"
+else
+  say "Use it with uv run python, or in a project: uv venv (python3 alone is still macOS's own)"
+fi

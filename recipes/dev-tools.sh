@@ -3,7 +3,7 @@
 #
 # Usage:     bash dev-tools.sh
 # Downloads: about 1 GB from Apple, then Homebrew from GitHub.
-# Takes:     5 to 20 minutes, depending on the node's line.
+# Takes:     about 2 minutes on a fast line (measured on macOS 27.2.1); longer on a slow one.
 # sudo:      yes (an NVTO renter's account has it without a password).
 # Safe to run again: what is already installed is left alone.
 set -euo pipefail
