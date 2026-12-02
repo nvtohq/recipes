@@ -8,6 +8,9 @@ by the machine's owner or by NVTO, and nothing here reaches the owner's Mac.
 
 [中文说明](README.zh.md)
 
+**Status:** new. The recipes pass their checks but have not yet been run end to end on a lease; if one fails,
+please open an issue with its output and the machine's macOS version.
+
 ## Recipes
 
 | Recipe | What it does | Needs |
