@@ -6,6 +6,8 @@ nothing but macOS; these get it ready for work in a few commands, with the versi
 Every recipe runs inside your own rented machine, as your account, only when you run it. Nothing here is installed
 by the machine's owner or by NVTO, and nothing here reaches the owner's Mac.
 
+A step-by-step guide, with how long each recipe takes: [English](https://nvto.com/docs/renters/setup) · [简体中文](https://nvto.com/zh/docs/renters/setup) · [日本語](https://nvto.com/ja/docs/renters/setup) · [한국어](https://nvto.com/ko/docs/renters/setup) · [Español](https://nvto.com/es/docs/renters/setup) · [Deutsch](https://nvto.com/de/docs/renters/setup) · [Français](https://nvto.com/fr/docs/renters/setup) · [Português](https://nvto.com/pt/docs/renters/setup)
+
 **Status:** each recipe was run twice, from a fresh machine, on an NVTO lease with macOS 27.2.1 (December 2026). If
 one fails for you, please open an issue with its output and the machine's macOS version.
 
