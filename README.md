@@ -6,8 +6,6 @@ nothing but macOS; these get it ready for work in a few commands, with the versi
 Every recipe runs inside your own rented machine, as your account, only when you run it. Nothing here is installed
 by the machine's owner or by NVTO, and nothing here reaches the owner's Mac.
 
-[中文说明](README.zh.md)
-
 **Status:** each recipe was run twice, from a fresh machine, on an NVTO lease with macOS 27.2.1 (December 2026). If
 one fails for you, please open an issue with its output and the machine's macOS version.
 
